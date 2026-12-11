@@ -18,3 +18,14 @@ Random Forest uses today's PM2.5 and PM10, two previous PM2.5 values and a trail
 
 ## Authorship
 Initial implementation generated with ChatGPT. Before publishing, study the code, test it, make your own improvements, and describe your contributions accurately. Do not present this as an undergraduate project completed in the past.
+
+## Application Screenshots
+
+### 1. Air Quality Dashboard
+![Air Quality Dashboard](screenshots/01-air-quality-dashboard.png)
+
+### 2. Historical Air Quality Trends
+![Historical Trends](screenshots/02-historical-trends.png)
+
+### 3. Random Forest Model Evaluation
+![Model Evaluation](screenshots/03-model-evaluation.png)
